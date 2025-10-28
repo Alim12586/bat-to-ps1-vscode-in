@@ -1,0 +1,32 @@
+{
+  "name": "bat-to-ps1-converter",
+  "displayName": "Bat to PS1 Converter",
+  "description": "Converts .bat files to .ps1 format inside VS Code",
+  "version": "1.0.1",
+  "publisher": "alim",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "activationEvents": [
+    "onCommand:extension.convertBatToPs1"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "extension.convertBatToPs1",
+        "title": "Convert .bat to .ps1"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "tsc -p ./",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.2.0",
+    "vscode": "^1.1.42"
+  }
+}
